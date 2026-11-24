@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Foodies
 
-## Getting Started
+Foodies is a meal discovery app based on the CSC480 project report. It supports searchable food listings, budget and preference recommendations, a documented recommendation fallback sequence, food details, favorites, Surprise Me, and food catalog administration.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The app stores its local development catalog and accounts in `data/foodies.json`, created on first run with sample food records. The API is implemented as Next.js Route Handlers under `app/api`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## MySQL schema
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The report specifies MySQL. The app uses `mysql2` and switches to MySQL when `MYSQL_HOST` or `DATABASE_URL` is configured; otherwise it uses the local JSON adapter. Copy `.env.example` to `.env.local`, set the MySQL credentials and an `ADMIN_EMAIL`, create the database, and apply `database/schema.sql`. The first catalog request seeds the sample menu in MySQL. The admin email is promoted to the administrator role; other new accounts are regular users. For a hosted database that requires TLS, use the `MYSQL_HOST` variables and set `MYSQL_SSL=true`; provide its CA PEM as `MYSQL_SSL_CA` when required. Never commit `.env.local` or expose database credentials in client code.
 
-## Learn More
+## API
 
-To learn more about Next.js, take a look at the following resources:
+- `GET /api/foods` — list food records
+- `POST /api/foods` — create a food record
+- `PUT /api/foods` — update a food record
+- `DELETE /api/foods` — remove a food record by `id`
+- `GET /api/recommend?budget=200&category=Thai&meal=Lunch&spice=Mild` — recommend matching food, with fallbacks that relax spice, then meal, then category
+- `GET /api/favorites`, `POST /api/favorites`, `DELETE /api/favorites` — list, save, and remove favorite food IDs
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Login and account creation use scrypt password hashes and HTTP-only session cookies. Catalog create/update/delete routes require the account matching `ADMIN_EMAIL`. Favorites are user-specific. For production, configure HTTPS and rotate the session secret/credentials according to your deployment practices.

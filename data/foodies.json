@@ -1,0 +1,145 @@
+{
+  "foods": [
+    {
+      "id": "f1",
+      "name": "Khao Soi",
+      "category": "Thai",
+      "price": 145,
+      "mealType": "Lunch",
+      "spicyLevel": "Medium",
+      "description": "Northern Thai curry noodle soup with crispy noodles, tender chicken, and a bright squeeze of lime.",
+      "imageURL": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f2",
+      "name": "Mango Sticky Rice",
+      "category": "Thai",
+      "price": 95,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "Sweet coconut sticky rice served with ripe mango and a drizzle of coconut cream.",
+      "imageURL": "https://images.unsplash.com/photo-1621293954908-907159247fc8?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f3",
+      "name": "Pad Thai",
+      "category": "Thai",
+      "price": 120,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "Wok-fried rice noodles with tamarind, egg, tofu, crushed peanuts, and fresh lime.",
+      "imageURL": "https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f4",
+      "name": "Green Curry",
+      "category": "Thai",
+      "price": 165,
+      "mealType": "Dinner",
+      "spicyLevel": "Hot",
+      "description": "Fragrant green curry with basil, vegetables, and your choice of tender protein.",
+      "imageURL": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f5",
+      "name": "Avocado Garden Bowl",
+      "category": "Healthy",
+      "price": 220,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A colorful bowl of greens, ripe avocado, grains, and zesty house dressing.",
+      "imageURL": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f6",
+      "name": "Truffle Mushroom Pasta",
+      "category": "Italian",
+      "price": 285,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "Silky pasta tossed with wild mushrooms, parmesan, and a hint of truffle.",
+      "imageURL": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f7",
+      "name": "Tom Yum Goong",
+      "category": "Thai",
+      "price": 185,
+      "mealType": "Lunch",
+      "spicyLevel": "Hot",
+      "description": "A lively hot and sour prawn soup with lemongrass, lime, and galangal.",
+      "imageURL": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f8",
+      "name": "Berry Breakfast Toast",
+      "category": "Healthy",
+      "price": 135,
+      "mealType": "Breakfast",
+      "spicyLevel": "Mild",
+      "description": "Golden sourdough topped with whipped ricotta, seasonal berries, and honey.",
+      "imageURL": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f9",
+      "name": "Margherita Pizza",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "Thin, blistered crust with tomato, mozzarella, and fragrant fresh basil.",
+      "imageURL": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f10",
+      "name": "Chicken Satay",
+      "category": "Thai",
+      "price": 115,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "Grilled marinated chicken skewers with a rich, gently spiced peanut sauce.",
+      "imageURL": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f11",
+      "name": "Classic Pancakes",
+      "category": "American",
+      "price": 155,
+      "mealType": "Breakfast",
+      "spicyLevel": "Mild",
+      "description": "Fluffy buttermilk pancakes with maple syrup and seasonal fruit.",
+      "imageURL": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f12",
+      "name": "Salmon Poke Bowl",
+      "category": "Japanese",
+      "price": 295,
+      "mealType": "Lunch",
+      "spicyLevel": "Medium",
+      "description": "Fresh salmon, sushi rice, edamame, avocado, and sesame soy dressing.",
+      "imageURL": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "favorites": [],
+  "users": [
+    {
+      "id": "25846348-1a32-4b20-9f47-325fd1a3c3bf",
+      "username": "okkar",
+      "email": "okkar2000@gmail.com",
+      "passwordHash": "1285cfef8503ea36581abcd0d47a1ce3:f44ad8cd538c7393c77a5075e035a2c3db840ed6382cfbb8cc1d720fb58c547336302706035229504bf44d91c9b19b01e563e2655868aec71bb952f2365f2005"
+    }
+  ],
+  "sessions": [
+    {
+      "tokenHash": "55e76ca2f0965957a6788d71752ba1976a3b744058b9a4c221b6ba74b5f4c38d",
+      "userId": "25846348-1a32-4b20-9f47-325fd1a3c3bf",
+      "expiresAt": 1798089638405
+    }
+  ],
+  "favoritesByUser": {
+    "25846348-1a32-4b20-9f47-325fd1a3c3bf": [
+      "f1"
+    ]
+  }
+}

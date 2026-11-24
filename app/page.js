@@ -1,69 +1,37 @@
-import Image from "next/image";
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+
+const icons = { search:'⌕', heart:'♡', home:'⌂', fork:'♨', bookmark:'▣', admin:'⚙', arrow:'↗', star:'✳', close:'×', filter:'☷', refresh:'↻' };
+const money = (price) => `฿${Number(price).toLocaleString()}`;
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.js
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+  const [foods, setFoods] = useState([]); const [favorites, setFavorites] = useState([]); const [view, setView] = useState('discover');
+  const [query, setQuery] = useState(''); const [budget, setBudget] = useState(''); const [category, setCategory] = useState('All'); const [meal, setMeal] = useState('Any'); const [spice, setSpice] = useState('Any');
+  const [results, setResults] = useState(null); const [note, setNote] = useState(''); const [selected, setSelected] = useState(null); const [loading, setLoading] = useState(true);
+  const [form, setForm] = useState({ name:'', category:'Thai', price:'', mealType:'Lunch', spicyLevel:'Mild', description:'', imageURL:'' });
+  const [message, setMessage] = useState('');
+  const [user,setUser]=useState(null); const [authOpen,setAuthOpen]=useState(false); const [authMode,setAuthMode]=useState('login'); const [authData,setAuthData]=useState({username:'',email:'',password:''}); const [authMessage,setAuthMessage]=useState(''); const [profileMenu,setProfileMenu]=useState(false);
+  async function load() { setLoading(true); try { const [a,b,c]=await Promise.all([fetch('/api/foods'),fetch('/api/favorites'),fetch('/api/auth')]); const foodsData=await a.json(); const favData=await b.json(); const auth=await c.json(); setFoods(foodsData.foods||[]); setFavorites(favData.favorites||[]); setUser(auth.user); } finally { setLoading(false); } }
+  useEffect(()=>{ load(); },[]);
+  useEffect(()=>{if(results!==null)requestAnimationFrame(()=>document.getElementById('results')?.scrollIntoView({behavior:'smooth',block:'start'}));},[results]);
+  const categories=['All',...new Set(foods.map(f=>f.category))];
+  const visible=useMemo(()=>{ let list=view==='favorites'?foods.filter(f=>favorites.includes(f.id)):foods; if(query)list=list.filter(f=>`${f.name} ${f.category} ${f.description}`.toLowerCase().includes(query.toLowerCase())); if(category!=='All')list=list.filter(f=>f.category===category); return list; },[foods,favorites,view,query,category]);
+  async function toggleFavorite(id) { if(!user){setAuthOpen(true);setAuthMessage('Log in to keep your favorite foods saved.');return;} const method=favorites.includes(id)?'DELETE':'POST'; const response=await fetch('/api/favorites',{method,headers:{'Content-Type':'application/json'},body:JSON.stringify({foodId:id})});if(!response.ok){setAuthMessage('Please log in to save favorites.');setAuthOpen(true);return;}await load(); }
+  async function submitAuth(e){e.preventDefault();setAuthMessage('');const response=await fetch('/api/auth',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...authData,action:authMode})});const data=await response.json();if(!response.ok){setAuthMessage(data.error||'Could not sign in.');return;}setUser(data.user);setAuthOpen(false);setAuthData({username:'',email:'',password:''});await load();}
+  async function logout(){await fetch('/api/auth',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'logout'})});setUser(null);setFavorites([]);}
+  async function recommend(surprise=false) { if(!surprise&&!budget){setNote('Choose a budget to get recommendations.');setResults([]);return;} if(surprise){setView('discover');setProfileMenu(false);} try{const params=new URLSearchParams({budget:budget||'999999',category:category==='All'?'':category,meal:meal==='Any'?'':meal,spice:spice==='Any'?'':spice,surprise:String(surprise)}); const response=await fetch(`/api/recommend?${params}`);const data=await response.json();if(!response.ok)throw new Error(data.error||'Could not load recommendations.');setResults(data.foods||[]);setNote(data.message||'');}catch(error){setResults([]);setNote(error.message||'Could not load recommendations.');} }
+  async function saveFood(e) { e.preventDefault(); setMessage(''); const method=form.id?'PUT':'POST'; const res=await fetch('/api/foods',{method,headers:{'Content-Type':'application/json'},body:JSON.stringify(form)}); const data=await res.json(); if(!res.ok){setMessage(data.error||'Could not save food.');return;} setForm({name:'',category:'Thai',price:'',mealType:'Lunch',spicyLevel:'Mild',description:'',imageURL:''}); setMessage('Food saved to your catalog.'); load(); }
+  async function removeFood(id) { if(!window.confirm('Remove this food from the catalog?'))return; const response=await fetch('/api/foods',{method:'DELETE',headers:{'Content-Type':'application/json'},body:JSON.stringify({id})});if(!response.ok){const data=await response.json();setMessage(data.error||'Could not remove food.');return;} load(); }
+  return <main className="app-shell"><aside className="sidebar"><a className="brand" href="/" onClick={e=>{e.preventDefault();setView('discover');setProfileMenu(false);window.scrollTo({top:0,behavior:'smooth'});}}><span className="brand-mark">f.</span><span>foodies<small>GOOD FOOD, GOOD MOOD</small></span></a><div className="side-label">MENU</div><button className={`nav-item ${view==='discover'?'active':''}`} onClick={()=>setView('discover')}><span>⌂</span> Discover</button><button className={`nav-item ${view==='favorites'?'active':''}`} onClick={()=>setView('favorites')}><span>♡</span> My favorites <b>{favorites.length}</b></button><div className="side-label explore-label">YOUR KITCHEN</div><button className={`nav-item ${view==='admin'?'active':''}`} onClick={()=>setView('admin')}><span>⚙</span> Manage foods</button><div className="sidebar-card"><div className="card-orb">✳</div><strong>Need a little inspiration?</strong><p>Let us pick something delicious for you.</p><button onClick={()=>recommend(true)}>Surprise me <span>↗</span></button></div><div className="profile"><button className="profile-main" onClick={()=>setProfileMenu(!profileMenu)}><div className="avatar">{user?.username?.slice(0,1).toUpperCase()||'F'}</div><span><strong>{user?.username||'Food explorer'}</strong><small>{user?.email||'Your personal kitchen'}</small></span></button><button className="more" aria-label="Profile options" onClick={()=>setProfileMenu(!profileMenu)}>•••</button>{profileMenu&&<div className="profile-menu"><button onClick={()=>{setView('discover');setProfileMenu(false);window.scrollTo({top:0,behavior:'smooth'});}}>Home</button><button onClick={()=>{setView('favorites');setProfileMenu(false);}}>My favorites</button>{user?<button onClick={()=>{logout();setProfileMenu(false);}}>Log out</button>:<button onClick={()=>{setAuthOpen(true);setAuthMessage('');setProfileMenu(false);}}>Log in / Create account</button>}</div>}</div></aside>
+  <section className="workspace"><header className="topbar"><div className="breadcrumbs"><button className="home-crumb" onClick={()=>{setView('discover');window.scrollTo({top:0,behavior:'smooth'});}}>Home</button> <span>/</span> <b>{view==='discover'?'Discover':view==='favorites'?'My favorites':'Manage foods'}</b></div><div className="top-actions"><span className="open-status"><i/> All cravings welcome</span><button className="circle-button" aria-label="Favorites" onClick={()=>setView('favorites')}>♡</button>{user?<button className="account-button" onClick={logout} title="Log out">{user.username.slice(0,1).toUpperCase()} <small>Log out</small></button>:<button className="login-button" onClick={()=>{setAuthOpen(true);setAuthMessage('');}}>Log in</button>}</div></header>
+  {view==='discover'&&<><section className="hero"><div className="hero-content"><div className="eyebrow"><span/> YOUR NEXT FAVORITE IS HERE</div><h1>What should<br/>you <em>eat today?</em></h1><p>Find the perfect bite for your mood, your budget, and every craving in between.</p><div className="hero-actions"><button className="hero-button" onClick={()=>document.getElementById('preferences')?.scrollIntoView({behavior:'smooth'})}>Find my meal <span>↗</span></button><button className="surprise-button" onClick={()=>recommend(true)}>Surprise me <span>✳</span></button></div><div className="hero-foot"><span>✳ THOUGHTFULLY PICKED FOR YOU</span><span>01 — 04</span></div></div><div className="hero-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1100&q=85" alt="Colorful fresh meal"/><div className="photo-tag"><span>✳</span><div><strong>Good things are cooking</strong><small>Fresh picks, just for you</small></div></div><div className="photo-index">F / 01</div></div><div className="hero-tint"/></section>
+  <div className="content"><section className="preferences" id="preferences"><div className="preference-copy"><div className="recommendation-mark" aria-hidden="true">✳</div><div className="section-kicker">YOUR PERSONAL FOOD GUIDE</div><h2>Find a meal<br/>made for you.</h2><p>Choose what matters today. We’ll find something delicious that fits.</p><div className="preference-note"><span>01</span> Four little choices. One very good meal.</div></div><div className="preference-form"><div className="preference-form-heading"><span>MAKE IT YOURS</span><span>✳</span></div><div className="preference-controls"><label><span>Budget</span><select value={budget} onChange={e=>setBudget(e.target.value)}><option value="">Any budget</option><option value="100">Under ฿100</option><option value="200">Under ฿200</option><option value="350">Under ฿350</option><option value="500">Under ฿500</option></select></label><label><span>Food type</span><select value={category} onChange={e=>setCategory(e.target.value)}>{categories.map(c=><option key={c}>{c}</option>)}</select></label><label><span>Meal time</span><select value={meal} onChange={e=>setMeal(e.target.value)}>{['Any','Breakfast','Lunch','Dinner','Snack'].map(x=><option key={x}>{x}</option>)}</select></label><label><span>Spice level</span><select value={spice} onChange={e=>setSpice(e.target.value)}>{['Any','Mild','Medium','Hot'].map(x=><option key={x}>{x}</option>)}</select></label><button className="recommend-button" onClick={()=>recommend()}>Show me what’s good <span>↗</span></button></div></div></section>
+  {results!==null&&<section className="results-block" id="results"><div className="section-heading"><div><div className="section-kicker">MADE FOR YOUR MOOD</div><h2>Your recommendations</h2><span className="recommendation-count">{results.length} {results.length===1?'dish':'dishes'}</span>{note&&<p className="result-note">{note}</p>}</div><button className="text-button" onClick={()=>{setResults(null);setNote('');}}>Clear results ×</button></div><FoodGrid foods={results} favorites={favorites} onFavorite={toggleFavorite} onSelect={setSelected}/></section>}
+  <section className="catalog"><div className="section-heading"><div><div className="section-kicker">A LITTLE SOMETHING FOR EVERYONE</div><h2>{view==='favorites'?'Your saved favorites':'Explore the menu'}</h2></div><div className="searchbox"><span>⌕</span><input placeholder="Search dishes, cuisines..." value={query} onChange={e=>setQuery(e.target.value)}/><kbd>⌘ K</kbd></div></div><div className="category-row">{categories.map(c=><button key={c} onClick={()=>setCategory(c)} className={category===c?'selected':''}>{c}</button>)}<span className="food-count">{visible.length} delicious finds</span></div>{loading?<p>Loading your menu…</p>:<FoodGrid foods={visible} favorites={favorites} onFavorite={toggleFavorite} onSelect={setSelected}/>}</section><footer className="footer"><span>FOODIES · MADE FOR THE LOVE OF GOOD FOOD</span><span>Find your perfect meal <b>✳</b></span></footer></div></>}
+  {view==='favorites'&&<div className="content page-content"><div className="section-kicker">YOUR PERSONAL COLLECTION</div><h1 className="page-title">The ones you love.</h1><p className="page-subtitle">All your saved dishes, ready whenever you are.</p><FoodGrid foods={visible} favorites={favorites} onFavorite={toggleFavorite} onSelect={setSelected}/></div>}
+  {view==='admin'&&<div className="content page-content admin-page"><div className="section-kicker">YOUR MENU, YOUR WAY</div><h1 className="page-title">Manage the menu.</h1><p className="page-subtitle">Keep your food collection fresh and up to date.</p>{user?.role!=='ADMIN'&&<p className="admin-warning">Administrator access is required to change the catalog. Set <code>ADMIN_EMAIL</code> in your local environment to your account email, then log in again.</p>}<form className="admin-form" onSubmit={saveFood}><h2>{form.id?'Edit food':'Add a new dish'}</h2><div className="form-grid">{[['name','Food name','text'],['category','Category','text'],['price','Price (฿)','number'],['mealType','Meal type','text'],['spicyLevel','Spice level','text'],['imageURL','Image URL','url']].map(([key,label,type])=><label key={key}>{label}<input required={key==='name'||key==='price'} type={type} value={form[key]} onChange={e=>setForm({...form,[key]:e.target.value})}/></label>)}</div><label>Description<textarea value={form.description} onChange={e=>setForm({...form,description:e.target.value})}/></label><button className="recommend-button">{form.id?'Update dish':'Add to menu'} ↗</button>{message&&<p className="result-note">{message}</p>}</form><h2 className="admin-list-title">Menu items <span>{foods.length}</span></h2><div className="admin-list">{foods.map(f=><div className="admin-row" key={f.id}><img src={f.imageURL} alt=""/><div><strong>{f.name}</strong><small>{f.category} · {f.mealType} · {money(f.price)}</small></div><button onClick={()=>{setForm({...f,price:String(f.price)});window.scrollTo({top:0,behavior:'smooth'});}}>Edit</button><button className="delete-button" onClick={()=>removeFood(f.id)}>Remove</button></div>)}</div></div>}
+  </section>{selected&&<div className="modal-backdrop" onClick={()=>setSelected(null)}><article className="detail-modal" onClick={e=>e.stopPropagation()}><button className="modal-close" onClick={()=>setSelected(null)}>×</button><img className="detail-image" src={selected.imageURL} alt={selected.name}/><div className="detail-body"><span className="food-category">{selected.category} · {selected.mealType}</span><h2>{selected.name}</h2><p>{selected.description}</p><div className="detail-meta"><strong>{money(selected.price)}</strong><span>Spice: {selected.spicyLevel}</span></div><button className="recommend-button" onClick={()=>toggleFavorite(selected.id)}>{favorites.includes(selected.id)?'♥ Saved to favorites':'♡ Add to favorites'}</button></div></article></div>}{authOpen&&<div className="modal-backdrop" onClick={()=>setAuthOpen(false)}><article className="auth-modal" onClick={e=>e.stopPropagation()}><button className="modal-close" onClick={()=>setAuthOpen(false)}>×</button><div className="section-kicker">WELCOME TO FOODIES</div><h2>{authMode==='login'?'Good to see you.':'Join the table.'}</h2><p>Save the dishes you love and find them again anytime.</p><form onSubmit={submitAuth}>{authMode==='register'&&<label>Your name<input required value={authData.username} onChange={e=>setAuthData({...authData,username:e.target.value})}/></label>}<label>Email<input required type="email" value={authData.email} onChange={e=>setAuthData({...authData,email:e.target.value})}/></label><label>Password<input required minLength={8} type="password" value={authData.password} onChange={e=>setAuthData({...authData,password:e.target.value})}/></label>{authMessage&&<p className="auth-message">{authMessage}</p>}<button className="recommend-button">{authMode==='login'?'Log in':'Create account'} ↗</button></form><button className="auth-switch" onClick={()=>{setAuthMode(authMode==='login'?'register':'login');setAuthMessage('');}}>{authMode==='login'?"New to Foodies? Create an account":"Already have an account? Log in"}</button></article></div>}</main>
 }
+
+function FoodGrid({foods,favorites,onFavorite,onSelect}) { if(!foods.length)return <div className="empty-state"><span>⌕</span><h3>Nothing on the plate yet.</h3><p>Try changing your filters or explore another category.</p></div>; return <div className="food-grid">{foods.map((food,i)=><article className="food-card" key={food.id}><button className="food-image" onClick={()=>onSelect(food)}><img src={food.imageURL} alt={food.name}/><span className="image-category">{food.category}</span></button><button className={`favorite-toggle ${favorites.includes(food.id)?'favorited':''}`} onClick={()=>onFavorite(food.id)} aria-label="Save to favorites">{favorites.includes(food.id)?'♥':'♡'}</button><button className="food-info" onClick={()=>onSelect(food)}><span className="food-category">{food.mealType} <i/> {food.spicyLevel}</span><strong>{food.name}</strong><div><span>{food.description}</span><b>{money(food.price)}</b></div></button></article>)}</div>; }
