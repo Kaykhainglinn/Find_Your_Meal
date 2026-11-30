@@ -18,7 +18,7 @@
       "mealType": "Snack",
       "spicyLevel": "Mild",
       "description": "Sweet coconut sticky rice served with ripe mango and a drizzle of coconut cream.",
-      "imageURL": "https://images.unsplash.com/photo-1621293954908-907159247fc8?auto=format&fit=crop&w=900&q=80"
+      "imageURL": "https://images.unsplash.com/photo-1705234384751-84081009588e?auto=format&fit=crop&w=900&q=80"
     },
     {
       "id": "f3",
@@ -119,6 +119,886 @@
       "spicyLevel": "Medium",
       "description": "Fresh salmon, sushi rice, edamame, avocado, and sesame soy dressing.",
       "imageURL": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "f13",
+      "name": "Drunken noodles (pad kee mao)",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/2wx8cm1763373419.jpg"
+    },
+    {
+      "id": "f14",
+      "name": "Lemongrass beef stew with noodles",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/ntafxw1763586291.jpg"
+    },
+    {
+      "id": "f15",
+      "name": "Massaman Beef curry",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg"
+    },
+    {
+      "id": "f16",
+      "name": "Pad See Ew",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg"
+    },
+    {
+      "id": "f17",
+      "name": "Panang chicken curry (kaeng panang gai)",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/0dhtwr1763371444.jpg"
+    },
+    {
+      "id": "f18",
+      "name": "Prawn stir-fry",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/96lt871763480970.jpg"
+    },
+    {
+      "id": "f19",
+      "name": "Red curry chicken kebabs",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/prjve31763486864.jpg"
+    },
+    {
+      "id": "f20",
+      "name": "Spicy Thai prawn noodles",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/568t931763584227.jpg"
+    },
+    {
+      "id": "f21",
+      "name": "Stir-fried chicken with chillies & basil",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/el64dy1763483009.jpg"
+    },
+    {
+      "id": "f22",
+      "name": "Thai beef stir-fry",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/kyuxew1763479470.jpg"
+    },
+    {
+      "id": "f23",
+      "name": "Thai chicken cakes with sweet chilli sauce",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Snack",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/6s3i3p1763488540.jpg"
+    },
+    {
+      "id": "f24",
+      "name": "Thai coconut & veg broth",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg"
+    },
+    {
+      "id": "f25",
+      "name": "Thai curry noodle soup",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/118oj61763423896.jpg"
+    },
+    {
+      "id": "f26",
+      "name": "Thai drumsticks",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/ittake1763586925.jpg"
+    },
+    {
+      "id": "f27",
+      "name": "Thai fried rice with prawns & peas",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg"
+    },
+    {
+      "id": "f28",
+      "name": "Thai green chicken soup",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/7kb44y1763589084.jpg"
+    },
+    {
+      "id": "f29",
+      "name": "Thai Green Curry",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg"
+    },
+    {
+      "id": "f30",
+      "name": "Thai pork & peanut curry",
+      "category": "Thai",
+      "price": 155,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Thai dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/snmtd61763426568.jpg"
+    },
+    {
+      "id": "f31",
+      "name": "Chicken Karaage",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg"
+    },
+    {
+      "id": "f32",
+      "name": "Honey Teriyaki Salmon",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg"
+    },
+    {
+      "id": "f33",
+      "name": "Japanese gohan rice",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/kw92t41604181871.jpg"
+    },
+    {
+      "id": "f34",
+      "name": "Japanese Katsudon",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/d8f6qx1604182128.jpg"
+    },
+    {
+      "id": "f35",
+      "name": "Katsu Chicken curry",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Dinner",
+      "spicyLevel": "Medium",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg"
+    },
+    {
+      "id": "f36",
+      "name": "Sushi",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg"
+    },
+    {
+      "id": "f37",
+      "name": "Teriyaki Chicken Casserole",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg"
+    },
+    {
+      "id": "f38",
+      "name": "Tonkatsu pork",
+      "category": "Japanese",
+      "price": 235,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Japanese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg"
+    },
+    {
+      "id": "f39",
+      "name": "Budino Di Ricotta",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/1549542877.jpg"
+    },
+    {
+      "id": "f40",
+      "name": "Chicken Alfredo Primavera",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg"
+    },
+    {
+      "id": "f41",
+      "name": "Chilli prawn linguine",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Medium",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/usywpp1511189717.jpg"
+    },
+    {
+      "id": "f42",
+      "name": "Fettuccine Alfredo",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg"
+    },
+    {
+      "id": "f43",
+      "name": "Fettucine alfredo",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/uquqtu1511178042.jpg"
+    },
+    {
+      "id": "f44",
+      "name": "Lasagne",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg"
+    },
+    {
+      "id": "f45",
+      "name": "Mediterranean Pasta Salad",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg"
+    },
+    {
+      "id": "f46",
+      "name": "Osso Buco alla Milanese",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wwuqvt1487345467.jpg"
+    },
+    {
+      "id": "f47",
+      "name": "Pilchard puttanesca",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/vvtvtr1511180578.jpg"
+    },
+    {
+      "id": "f48",
+      "name": "Pizza Express Margherita",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg"
+    },
+    {
+      "id": "f49",
+      "name": "Potato Gratin with Chicken",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg"
+    },
+    {
+      "id": "f50",
+      "name": "Ribollita",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xrrwpx1487347049.jpg"
+    },
+    {
+      "id": "f51",
+      "name": "Rigatoni with fennel sausage sauce",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/qtqvys1468573168.jpg"
+    },
+    {
+      "id": "f52",
+      "name": "Salmon Prawn Risotto",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xxrxux1503070723.jpg"
+    },
+    {
+      "id": "f53",
+      "name": "Spaghetti alla Carbonara",
+      "category": "Italian",
+      "price": 245,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Italian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg"
+    },
+    {
+      "id": "f54",
+      "name": "BeaverTails",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/ryppsv1511815505.jpg"
+    },
+    {
+      "id": "f55",
+      "name": "Breakfast Potatoes",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Breakfast",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/1550441882.jpg"
+    },
+    {
+      "id": "f56",
+      "name": "Canadian Butter Tarts",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg"
+    },
+    {
+      "id": "f57",
+      "name": "Classic Tourtière",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/0sd7ac1764787957.jpg"
+    },
+    {
+      "id": "f58",
+      "name": "Date squares",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/u4scbo1764446514.jpg"
+    },
+    {
+      "id": "f59",
+      "name": "Figgy Duff",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/kzi6p51764787198.jpg"
+    },
+    {
+      "id": "f60",
+      "name": "Flapper Pie",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/6ht8141764786479.jpg"
+    },
+    {
+      "id": "f61",
+      "name": "Hodge Podge",
+      "category": "Canadian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Canadian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xihv0c1764447887.jpg"
+    },
+    {
+      "id": "f62",
+      "name": " Bubble & Squeak",
+      "category": "British",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xusqvw1511638311.jpg"
+    },
+    {
+      "id": "f63",
+      "name": "Apple & Blackberry Crumble",
+      "category": "British",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg"
+    },
+    {
+      "id": "f64",
+      "name": "Apple Frangipan Tart",
+      "category": "British",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg"
+    },
+    {
+      "id": "f65",
+      "name": "Baked salmon with fennel & tomatoes",
+      "category": "British",
+      "price": 175,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/1548772327.jpg"
+    },
+    {
+      "id": "f66",
+      "name": "Bakewell tart",
+      "category": "British",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg"
+    },
+    {
+      "id": "f67",
+      "name": "Battenberg Cake",
+      "category": "British",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/ywwrsp1511720277.jpg"
+    },
+    {
+      "id": "f68",
+      "name": "Bean & Sausage Hotpot",
+      "category": "British",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Medium",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/vxuyrx1511302687.jpg"
+    },
+    {
+      "id": "f69",
+      "name": "Beef and Mustard Pie",
+      "category": "British",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/sytuqu1511553755.jpg"
+    },
+    {
+      "id": "f70",
+      "name": "Beef and Oyster pie",
+      "category": "British",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wrssvt1511556563.jpg"
+    },
+    {
+      "id": "f71",
+      "name": "Beef Dumpling Stew",
+      "category": "British",
+      "price": 175,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A British dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/uyqrrv1511553350.jpg"
+    },
+    {
+      "id": "f72",
+      "name": "Air Fryer Egg Rolls",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg"
+    },
+    {
+      "id": "f73",
+      "name": "Beef and Broccoli Stir-Fry",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg"
+    },
+    {
+      "id": "f74",
+      "name": "Beef Lo Mein",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/1529444830.jpg"
+    },
+    {
+      "id": "f75",
+      "name": "Chicken Congee",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/1529446352.jpg"
+    },
+    {
+      "id": "f76",
+      "name": "Chicken Fried Rice",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg"
+    },
+    {
+      "id": "f77",
+      "name": "Chinese Orange Chicken",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg"
+    },
+    {
+      "id": "f78",
+      "name": "Chinese Tomato Egg Stir Fry",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg"
+    },
+    {
+      "id": "f79",
+      "name": "Egg Drop Soup",
+      "category": "Chinese",
+      "price": 175,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Chinese dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/1529446137.jpg"
+    },
+    {
+      "id": "f80",
+      "name": "Air fryer patatas bravas",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg"
+    },
+    {
+      "id": "f81",
+      "name": "Ajo blanco",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg"
+    },
+    {
+      "id": "f82",
+      "name": "Arroz al horno (baked rice)",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg"
+    },
+    {
+      "id": "f83",
+      "name": "Arroz con gambas y calamar",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg"
+    },
+    {
+      "id": "f84",
+      "name": "Chicken & chorizo rice pot",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg"
+    },
+    {
+      "id": "f85",
+      "name": "Chicken with saffron, raisins & pine nuts",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/4mhr3u1763481087.jpg"
+    },
+    {
+      "id": "f86",
+      "name": "Chickpea, chorizo & spinach stew",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Dinner",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg"
+    },
+    {
+      "id": "f87",
+      "name": "Chocolate churros with chocolate & salted caramel sauce",
+      "category": "Spanish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Spanish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/erzs951763296201.jpg"
+    },
+    {
+      "id": "f88",
+      "name": "Adana kebab",
+      "category": "Turkish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Turkish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg"
+    },
+    {
+      "id": "f89",
+      "name": "Apricot & Turkish delight mess",
+      "category": "Turkish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Turkish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/p277uc1764109195.jpg"
+    },
+    {
+      "id": "f90",
+      "name": "Aubergine & hummus grills",
+      "category": "Turkish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Turkish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg"
+    },
+    {
+      "id": "f91",
+      "name": "Aubergine couscous salad",
+      "category": "Turkish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Turkish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/02s6gc1763799560.jpg"
+    },
+    {
+      "id": "f92",
+      "name": "Baklava with spiced nuts, ricotta & chocolate",
+      "category": "Turkish",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Turkish dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/ytme8t1764111401.jpg"
+    },
+    {
+      "id": "f93",
+      "name": "Chicken Quinoa Greek Salad",
+      "category": "Greek",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Greek dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/k29viq1585565980.jpg"
+    },
+    {
+      "id": "f94",
+      "name": "Garides Saganaki",
+      "category": "Greek",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Greek dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg"
+    },
+    {
+      "id": "f95",
+      "name": "Gigantes Plaki",
+      "category": "Greek",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Greek dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/b79r6f1585566277.jpg"
+    },
+    {
+      "id": "f96",
+      "name": "Honey Yogurt Cheesecake",
+      "category": "Greek",
+      "price": 175,
+      "mealType": "Snack",
+      "spicyLevel": "Mild",
+      "description": "A Greek dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/y2irzl1585563479.jpg"
+    },
+    {
+      "id": "f97",
+      "name": "Braised Beef Chilli",
+      "category": "Mexican",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Medium",
+      "description": "A Mexican dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/uuqvwu1504629254.jpg"
+    },
+    {
+      "id": "f98",
+      "name": "Cajun spiced fish tacos",
+      "category": "Mexican",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Mexican dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg"
+    },
+    {
+      "id": "f99",
+      "name": "Anzac biscuits",
+      "category": "Australian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Australian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg"
+    },
+    {
+      "id": "f100",
+      "name": "Aussie Burgers",
+      "category": "Australian",
+      "price": 175,
+      "mealType": "Lunch",
+      "spicyLevel": "Mild",
+      "description": "A Australian dish prepared in the traditional style and served fresh.",
+      "imageURL": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg"
     }
   ],
   "favorites": [],
