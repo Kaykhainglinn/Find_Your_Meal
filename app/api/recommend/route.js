@@ -1,3 +1,4 @@
+
 import { getFoods } from '@/lib/db';
 
 const normalize = (value) => String(value ?? '').trim().toLowerCase();
